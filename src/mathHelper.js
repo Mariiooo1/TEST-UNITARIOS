@@ -7,4 +7,15 @@ function divide(a, b) {
   return a / b;
 }
 
-module.exports = { add, divide };
+function subtract(a, b) {
+  return a - b;
+}
+
+function multiply(a, b) {
+  if (a === 0 || b === 0) {
+      throw new Error('El resultado de multiplicar por cero siempre es cero.');
+    }
+  return a * b;
+}
+
+module.exports = { add, divide, subtract, multiply };
